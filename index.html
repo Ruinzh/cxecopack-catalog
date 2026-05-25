@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CXECOpack | Professional Packaging Solutions</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        :root {
+            --eco-green: #8ec63f;
+            --eco-green-dark: #7ab32f;
+        }
+        body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+        .bg-eco-green { background-color: var(--eco-green); }
+        .text-eco-green { color: var(--eco-green); }
+        .border-eco-green { border-color: var(--eco-green); }
+        .hover\:bg-eco-green-dark:hover { background-color: var(--eco-green-dark); }
+        .product-card:hover { transform: translateY(-5px); transition: all 0.3s ease; }
+        .product-image { object-fit: cover; height: 100%; width: 100%; }
+        .category-nav::-webkit-scrollbar { display: none; }
+        .scroll-mt-32 { scroll-margin-top: 8rem; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex items-center">
+                    <span class="text-2xl font-bold text-gray-800">CXECO<span class="text-eco-green">pack</span></span>
+                </div>
+                <div class="hidden md:flex space-x-6 text-sm font-medium">
+                    <a href="#boxes" class="text-gray-500 hover:text-eco-green px-1 pt-1 transition">Boxes</a>
+                    <a href="#bags" class="text-gray-500 hover:text-eco-green px-1 pt-1 transition">Bags</a>
+                    <a href="#flexible" class="text-gray-500 hover:text-eco-green px-1 pt-1 transition">Flexible</a>
+                    <a href="#cards" class="text-gray-500 hover:text-eco-green px-1 pt-1 transition">Cards</a>
+                    <a href="#stickers" class="text-gray-500 hover:text-eco-green px-1 pt-1 transition">Labels</a>
+                </div>
+                <div>
+                    <a href="#quote-form" class="bg-eco-green text-white px-5 py-2 rounded-md text-sm font-semibold hover:bg-eco-green-dark transition shadow-sm">Get a Free Quote</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="bg-eco-green text-white py-12 px-4 text-center">
+        <h1 class="text-4xl md:text-5xl font-bold mb-4">Elevate Your Brand with Custom Packaging</h1>
+        <p class="text-lg text-white max-w-2xl mx-auto mb-8 opacity-95">Discover our 2026 curated collection of high-conversion packaging solutions tailored for global brands.</p>
+        <div class="flex justify-center space-x-4">
+            <span class="bg-white text-gray-800 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider shadow-sm">33 Years Experience</span>
+            <span class="bg-black/10 text-white px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">BRC/FDA/ISO14001/ISO45001 Certified</span>
+        </div>
+    </header>
+
+    <!-- Category Quick Nav -->
+    <div class="bg-white border-b sticky top-16 z-40 overflow-x-auto category-nav">
+        <div class="max-w-7xl mx-auto px-4 flex space-x-8 py-3 whitespace-nowrap">
+            <a href="#boxes" class="spy-link text-sm font-semibold text-gray-600 hover:text-eco-green transition-colors duration-200">Paper Boxes</a>
+            <a href="#bags" class="spy-link text-sm font-semibold text-gray-600 hover:text-eco-green transition-colors duration-200">Paper Bags</a>
+            <a href="#flexible" class="spy-link text-sm font-semibold text-gray-600 hover:text-eco-green transition-colors duration-200">Flexible Packaging</a>
+            <a href="#cards" class="spy-link text-sm font-semibold text-gray-600 hover:text-eco-green transition-colors duration-200">Brand Cards</a>
+            <a href="#stickers" class="spy-link text-sm font-semibold text-gray-600 hover:text-eco-green transition-colors duration-200">Labels & Stickers</a>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+
+        <!-- PAPER BOXES SECTION -->
+        <section id="boxes" class="mb-20 scroll-mt-32">
+            <div class="flex items-center justify-between mb-8 border-b border-gray-200 pb-4">
+                <h2 class="text-3xl font-bold text-gray-900">Custom Paper Boxes</h2>
+                <span class="text-gray-400 text-sm">Best Selling Styles 2026</span>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Product 1: Mailer Boxes -->
+                <div class="product-card bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100 group">
+                    <div class="h-64 relative">
+                        <img src="https://sc02.alicdn.com/kf/A77cd665f66d343bb9b41b6a86fe0100aU.png" alt="Custom Mailer Box" class="product-image">
+                        <div class="absolute top-4 left-4">
+                            <span class="bg-eco-green text-white text-[10px] font-bold px-2 py-1 rounded uppercase">The Unboxing King</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Custom Mailer Boxes</h3>
+                        <ul class="text-sm text-gray-600 space-y-1 mb-4">
+                            <li><span class="font-semibold text-gray-800">Structure:</span> Tab Locking Mailer</li>
+                            <li><span class="font-semibold text-gray-800">Material:</span> E-flute Corrugated</li>
+                            <li><span class="font-semibold text-gray-800">MOQ:</span> 500 pcs</li>
+                        </ul>
+                        <a href="#quote-form" class="block w-full bg-eco-green text-white py-2 rounded text-sm font-semibold hover:bg-eco-green-dark transition text-center">Customize Now</a>
+                    </div>
+                </div>
+                <!-- Product 2: Folding Cartons -->
+                <div class="product-card bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100">
+                    <div class="h-64 relative">
+                        <img src="https://sc02.alicdn.com/kf/Afcdfd81f36e146539ff718818d801648Q.png" alt="Retail Product Box" class="product-image">
+                        <div class="absolute top-4 left-4">
+                            <span class="bg-eco-green text-white text-[10px] font-bold px-2 py-1 rounded uppercase">Retail Ready</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Retail Product Boxes</h3>
+                        <ul class="text-sm text-gray-600 space-y-1 mb-4">
+                            <li><span class="font-semibold text-gray-800">Structure:</span> Straight Tuck End</li>
+                            <li><span class="font-semibold text-gray-800">Material:</span> 350gsm Cardboard</li>
+                            <li><span class="font-semibold text-gray-800">MOQ:</span> 1000 pcs</li>
+                        </ul>
+                        <a href="#quote-form" class="block w-full bg-eco-green text-white py-2 rounded text-sm font-semibold hover:bg-eco-green-dark transition text-center">Customize Now</a>
+                    </div>
+                </div>
+                <!-- Product 3: Collapsible Rigid Boxes -->
+                <div class="product-card bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100">
+                    <div class="h-64 relative">
+                        <img src="https://sc02.alicdn.com/kf/Ae552936bac2341e8a9565d815ca86315Y.png" alt="Collapsible Magnetic Gift Box" class="product-image">
+                        <div class="absolute top-4 left-4">
+                            <span class="bg-eco-green text-white text-[10px] font-bold px-2 py-1 rounded uppercase">Space Saving</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Collapsible Gift Boxes</h3>
+                        <ul class="text-sm text-gray-600 space-y-1 mb-4">
+                            <li><span class="font-semibold text-gray-800">Structure:</span> Foldable Magnetic</li>
+                            <li><span class="font-semibold text-gray-800">Material:</span> 1200gsm Rigid Board</li>
+                            <li><span class="font-semibold text-gray-800">MOQ:</span> 500 pcs</li>
+                        </ul>
+                        <a href="#quote-form" class="block w-full bg-eco-green text-white py-2 rounded text-sm font-semibold hover:bg-eco-green-dark transition text-center">Customize Now</a>
+                    </div>
+                </div>
+                <!-- Product 4: Premium Hoodie Box -->
+                <div class="product-card bg-white rounded-xl overflow-hidden shadow-sm border-2 border-eco-green shadow-md">
+                    <div class="h-64 relative">
+                        <img src="https://sc02.alicdn.com/kf/A2375dd72eeb5421d9f90501aa8ca578fF.png" alt="Premium Hoodie Box" class="product-image">
+                        <div class="absolute top-4 left-4">
+                            <span class="bg-eco-green text-white text-[10px] font-bold px-2 py-1 rounded uppercase">Brand Experience</span>
+                        </div>
+                        <div class="absolute top-4 right-4">
+                            <span class="bg-white text-gray-900 text-[10px] font-bold px-2 py-1 rounded">HOT SELLER</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Premium Hoodie Box</h3>
+                        <ul class="text-sm text-gray-600 space-y-1 mb-4">
+                            <li><span class="font-semibold text-gray-800">Structure:</span> Single-walled Mailer</li>
+                            <li><span class="font-semibold text-gray-800">Material:</span> Recycled Corrugated</li>
+                            <li><span class="font-semibold text-gray-800">Feature:</span> Internal Printing</li>
+                        </ul>
+                        <a href="#quote-form" class="block w-full bg-eco-green text-white py-2 rounded text-sm font-semibold hover:bg-eco-green-dark transition text-center">Customize Now</a>
+                    </div>
+                </div>
+                <!-- Product 5: Counter Display -->
+                <div class="product-card bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100">
+                    <div class="h-64 relative">
+                        <img src="https://sc02.alicdn.com/kf/A0c9237b78d9447b39eb56a2773d50de1V.png" alt="Counter Display" class="product-image">
+                        <div class="absolute top-4 left-4">
+                            <span class="bg-eco-green text-white text-[10px] font-bold px-2 py-1 rounded uppercase">Self-Selling Power</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Counter Display PDQ</h3>
+                        <ul class="text-sm text-gray-600 space-y-1 mb-4">
+                            <li><span class="font-semibold text-gray-800">Structure:</span> Tiered Display</li>
+                            <li><span class="font-semibold text-gray-800">Material:</span> F-flute Corrugated</li>
+                            <li><span class="font-semibold text-gray-800">Feature:</span> Header Board</li>
+                        </ul>
+                        <a href="#quote-form" class="block w-full bg-eco-green text-white py-2 rounded text-sm font-semibold hover:bg-eco-green-dark transition text-center">Customize Now</a>
+                    </div>
+                </div>
+                <!-- Product 6: Sleeve Boxes -->
+                <div class="product-card bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100">
+                    <div class="h-64 relative">
+                        <img src="https://sc02.alicdn.com/kf/A32c28e1872d74a069ef48d704a4bd681r.png" alt="Sliding Tray Box" class="product-image">
+                        <div class="absolute top-4 left-4">
+                            <span class="bg-eco-green text-white text-[10px] font-bold px-2 py-1 rounded uppercase">Sophisticated Reveal</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Sleeve & Tray Boxes</h3>
+                        <ul class="text-sm text-gray-600 space-y-1 mb-4">
+                            <li><span class="font-semibold text-gray-800">Structure:</span> Drawer Style</li>
+                            <li><span class="font-semibold text-gray-800">Material:</span> 800gsm Cardboard</li>
+                            <li><span class="font-semibold text-gray-800">MOQ:</span> 500 pcs</li>
+                        </ul>
+                        <a href="#quote-form" class="block w-full bg-eco-green text-white py-2 rounded text-sm font-semibold hover:bg-eco-green-dark transition text-center">Customize Now</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAPER BAGS SECTION -->
+        <section id="bags" class="mb-24 scroll-mt-32">
+            <div class="flex items-center justify-between mb-8 border-b border-gray-200 pb-4">
+                <h2 class="text-3xl font-bold text-gray-900">Custom Paper Bags</h2>
+                <span class="text-gray-400 text-sm">Luxury & Eco-friendly Solutions</span>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Card 1: Luxury Shopping Bag -->
+                <div class="product-card bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100 flex flex-col">
+                    <div class="h-64 relative">
+                        <img src="https://sc02.alicdn.com/kf/A0178f539a8d541cabf8ef654e66a32fe4.png" alt="Luxury Shopping Bag" class="product-image">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex flex-col justify-end p-6">
+                            <span class="bg-white text-gray-900 text-[10px] font-bold px-2 py-1 rounded w-max mb-2 uppercase">Best Seller</span>
+                            <h4 class="text-xl font-bold text-white mb-1">Luxury Shopping Bag</h4>
+                            <p class="text-white/80 text-[10px]">Premium Finish | Ribbon Handles</p>
+                        </div>
+                    </div>
+                    <div class="p-6 flex flex-grow flex-col">
+                        <div class="flex-grow">
+                            <ul class="text-xs text-gray-600 space-y-1 mb-4">
+                                <li>• 200-300gsm Art Paper</li>
+                                <li>• Luxury Brand Quality</li>
+                            </ul>
+                        </div>
+                        <a href="#quote-form" class="block w-full border border-eco-green text-eco-green py-2 rounded text-xs font-bold hover:bg-eco-green hover:text-white transition text-center">Get Quote</a>
+                    </div>
+                </div>
+                <!-- Bag 1: Takeaway Bag -->
+                <div class="product-card bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100 flex flex-col">
+                    <div class="h-64 relative">
+                        <img src="https://sc02.alicdn.com/kf/Ad91cf538a03c45219e2aab0d9123c8323.png" alt="Takeaway Bag" class="product-image">
+                        <div class="absolute top-4 left-4">
+                            <span class="bg-eco-green text-white text-[10px] font-bold px-2 py-1 rounded uppercase">Food Safe</span>
+                        </div>
+                    </div>
+                    <div class="p-6 flex flex-grow flex-col">
+                        <div class="flex-grow">
+                            <h4 class="font-bold text-gray-900 text-lg mb-2">Takeaway Bag</h4>
+                            <ul class="text-xs text-gray-600 space-y-1 mb-4">
+                                <li>• 120-160g Kraft</li>
+                                <li>• Quick Service</li>
+                            </ul>
+                        </div>
+                        <a href="#quote-form" class="block w-full border border-eco-green text-eco-green py-2 rounded text-xs font-bold hover:bg-eco-green hover:text-white transition text-center">Get Quote</a>
+                    </div>
+                </div>
+                <!-- Bag 2: Die-cut Bag -->
+                <div class="product-card bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100 flex flex-col">
+                    <div class="h-64 relative">
+                        <img src="https://sc02.alicdn.com/kf/A9031cf3782424f0aab13ea3307668b27X.png" alt="Die-cut Handle Bag" class="product-image">
+                        <div class="absolute top-4 left-4">
+                            <span class="bg-eco-green text-white text-[10px] font-bold px-2 py-1 rounded uppercase">Minimalist</span>
+                        </div>
+                    </div>
+                    <div class="p-6 flex flex-grow flex-col">
+                        <div class="flex-grow">
+                            <h4 class="font-bold text-gray-900 text-lg mb-2">Die-cut Handle Bag</h4>
+                            <ul class="text-xs text-gray-600 space-y-1 mb-4">
+                                <li>• 150-250gsm</li>
+                                <li>• Minimalist Look</li>
+                            </ul>
+                        </div>
+                        <a href="#quote-form" class="block w-full border border-eco-green text-eco-green py-2 rounded text-xs font-bold hover:bg-eco-green hover:text-white transition text-center">Get Quote</a>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </section>
+
+        <!-- FLEXIBLE PACKAGING SECTION -->
+        <section id="flexible" class="mb-20 scroll-mt-32">
+            <div class="flex items-center justify-between mb-8 border-b border-gray-200 pb-4">
+                <h2 class="text-3xl font-bold text-gray-900">Flexible Packaging & Rolls</h2>
+                <span class="text-gray-400 text-sm">Industrial Grade Food Solutions</span>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Product 1: Three Side Seal Pouch -->
+                <div class="product-card bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100">
+                    <div class="h-56 relative">
+                        <img src="https://sc02.alicdn.com/kf/Ace6b0792c4414857a5e2cdf2d20c9168c.png" alt="Three Side Seal Pouch" class="product-image">
+                        <div class="absolute top-4 left-4">
+                            <span class="bg-eco-green text-white text-[10px] font-bold px-2 py-1 rounded uppercase">Efficient Packaging</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Three Side Seal Pouch</h3>
+                        <p class="text-xs text-gray-500 mb-4">Flat Pouch | Vacuum Seal & Sachet</p>
+                        <a href="#quote-form" class="block w-full bg-eco-green text-white py-2 rounded text-sm font-semibold hover:bg-eco-green-dark transition text-center">Get Quote</a>
+                    </div>
+                </div>
+                <!-- Product 2: Side Gusseted Bags -->
+                <div class="product-card bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100">
+                    <div class="h-56 relative">
+                        <img src="https://sc02.alicdn.com/kf/A7b336e2d888f4cf4abbd59c6f201724bP.png" alt="Side Gusseted Bags" class="product-image">
+                        <div class="absolute top-4 left-4">
+                            <span class="bg-eco-green text-white text-[10px] font-bold px-2 py-1 rounded uppercase">High Capacity</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Side Gusseted Bags</h3>
+                        <p class="text-xs text-gray-500 mb-4">M-Seal | Pet Food Solutions</p>
+                        <a href="#quote-form" class="block w-full bg-eco-green text-white py-2 rounded text-sm font-semibold hover:bg-eco-green-dark transition text-center">Get Quote</a>
+                    </div>
+                </div>
+                <!-- Product 3: Stand-up Pouch -->
+                <div class="product-card bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100">
+                    <div class="h-56 relative">
+                        <img src="https://sc02.alicdn.com/kf/A30fdd460c73049efa7674347575f24c8R.png" alt="Stand-up Pouch" class="product-image">
+                        <div class="absolute top-4 left-4">
+                            <span class="bg-eco-green text-white text-[10px] font-bold px-2 py-1 rounded uppercase">Versatile Solution</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Stand-up Pouch</h3>
+                        <p class="text-xs text-gray-500 mb-4">Doypack | Resealable Zipper & Tear Notch</p>
+                        <a href="#quote-form" class="block w-full bg-eco-green text-white py-2 rounded text-sm font-semibold hover:bg-eco-green-dark transition text-center">Get Quote</a>
+                    </div>
+                </div>
+                <!-- Product 4: Potato Chip Roll -->
+                <div class="product-card bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100">
+                    <div class="h-56 relative">
+                        <img src="https://sc02.alicdn.com/kf/Adbf3aabe1bcb44cea15cf7444941d5a2q.png" alt="Film Roll" class="product-image">
+                        <div class="absolute top-4 left-4">
+                            <span class="bg-eco-green text-white text-[10px] font-bold px-2 py-1 rounded uppercase">Mass Production</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Potato Chip Film Roll</h3>
+                        <p class="text-xs text-gray-500 mb-4">High-Speed Laminated Roll</p>
+                        <a href="#quote-form" class="block w-full bg-eco-green text-white py-2 rounded text-sm font-semibold hover:bg-eco-green-dark transition text-center">Get Quote</a>
+                    </div>
+                </div>
+                <!-- Product 5: Tea Tag Roll -->
+                <div class="product-card bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100">
+                    <div class="h-56 relative">
+                        <img src="https://sc02.alicdn.com/kf/A6c164dae67924f21855f98fb69a05c41M.png" alt="Tea Tag Rolls" class="product-image">
+                        <div class="absolute top-4 left-4">
+                            <span class="bg-eco-green text-white text-[10px] font-bold px-2 py-1 rounded uppercase">Automated Tagging</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Tea Bag Tag Roll</h3>
+                        <p class="text-xs text-gray-500 mb-4">Special Non-adhesive Paper | Double-sided Print</p>
+                        <a href="#quote-form" class="block w-full bg-eco-green text-white py-2 rounded text-sm font-semibold hover:bg-eco-green-dark transition text-center">Get Quote</a>
+                    </div>
+                </div>
+                <!-- Product 6: Spout Pouch -->
+                <div class="product-card bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100">
+                    <div class="h-56 relative">
+                        <img src="https://sc02.alicdn.com/kf/Ad0411ca190d24b928caec046e21bf7cbj.png" alt="Spout Pouch" class="product-image">
+                        <div class="absolute top-4 left-4">
+                            <span class="bg-eco-green text-white text-[10px] font-bold px-2 py-1 rounded uppercase">Portable Liquid</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Spout Pouch for Liquid</h3>
+                        <p class="text-xs text-gray-500 mb-4">Baby Food, Juice & Sauces</p>
+                        <a href="#quote-form" class="block w-full bg-eco-green text-white py-2 rounded text-sm font-semibold hover:bg-eco-green-dark transition text-center">Get Quote</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CARDS SECTION -->
+        <section id="cards" class="mb-20 scroll-mt-32">
+            <div class="flex items-center justify-between mb-8 border-b border-gray-200 pb-4">
+                <h2 class="text-3xl font-bold text-gray-900">Brand Cards & Inserts</h2>
+                <span class="text-gray-400 text-sm">Essential Brand Marketing</span>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Card 1: Gold Foil -->
+                <div class="product-card bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100 transition group flex flex-col">
+                    <div class="h-48 relative">
+                        <img src="https://sc02.alicdn.com/kf/A2c8fc3734e83424e84d7ad48edf785b6w.png" alt="Gold Foil Thank You Card" class="product-image">
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <div class="flex-grow">
+                            <h5 class="font-bold text-gray-900 flex justify-between">Gold Foil Thank You Card <i class="fas fa-star text-yellow-400 opacity-0 group-hover:opacity-100 transition"></i></h5>
+                            <p class="text-[10px] text-gray-400 mb-4 italic">Customer Retention</p>
+                        </div>
+                        <a href="#quote-form" class="block w-full border border-eco-green text-eco-green py-2 rounded text-xs font-bold hover:bg-eco-green hover:text-white transition text-center">Order Now</a>
+                    </div>
+                </div>
+                <!-- Card 2: Social & Review -->
+                <div class="product-card bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100 transition group flex flex-col">
+                    <div class="h-48 relative">
+                        <img src="https://sc02.alicdn.com/kf/A4c91fbeac7854522926c0f367d6d8bb9b.png" alt="QR Code Social & Review Cards" class="product-image">
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <div class="flex-grow">
+                            <h5 class="font-bold text-gray-900">QR Code Social & Review Cards</h5>
+                            <p class="text-[10px] text-gray-400 mb-4 italic">Boost Social Presence</p>
+                        </div>
+                        <a href="#quote-form" class="block w-full border border-eco-green text-eco-green py-2 rounded text-xs font-bold hover:bg-eco-green hover:text-white transition text-center">Order Now</a>
+                    </div>
+                </div>
+                <!-- Card 3: Care Instruction -->
+                <div class="product-card bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100 transition group flex flex-col">
+                    <div class="h-48 relative">
+                        <img src="https://sc02.alicdn.com/kf/A7cf006a418fe4b4697a1a0f9c2e4f7c40.png" alt="Care Instruction & After-sales Cards" class="product-image">
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <div class="flex-grow">
+                            <h5 class="font-bold text-gray-900">Care Instruction & After-sales Cards</h5>
+                            <p class="text-[10px] text-gray-400 mb-4 italic">Enhance Customer Trust</p>
+                        </div>
+                        <a href="#quote-form" class="block w-full border border-eco-green text-eco-green py-2 rounded text-xs font-bold hover:bg-eco-green hover:text-white transition text-center">Order Now</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- STICKERS SECTION -->
+        <section id="stickers" class="mb-24 scroll-mt-32">
+            <div class="flex items-center justify-between mb-8 border-b border-gray-200 pb-4">
+                <h2 class="text-3xl font-bold text-gray-900">Labels & Stickers</h2>
+                <span class="text-gray-400 text-sm">Industrial Grade Quality</span>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Label 1: Die-cut Vinyl -->
+                <div class="product-card bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100">
+                    <div class="h-48 relative">
+                        <img src="https://sc02.alicdn.com/kf/A956e8b12d753491a9c04ca121e9498a9P.png" alt="Die-cut Vinyl Sticker" class="product-image">
+                        <div class="absolute top-4 left-4">
+                            <span class="bg-eco-green text-white text-[10px] font-bold px-2 py-1 rounded uppercase">Weatherproof</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-lg font-bold text-gray-900 mb-1">Die-cut Vinyl Sticker</h3>
+                        <p class="text-xs text-gray-500 mb-4">Waterproof | Custom Shapes</p>
+                        <a href="#quote-form" class="block w-full border border-eco-green text-eco-green py-2 rounded text-xs font-bold hover:bg-eco-green hover:text-white transition text-center">Get Samples</a>
+                    </div>
+                </div>
+                <!-- Label 2: Roll Labels -->
+                <div class="product-card bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100">
+                    <div class="h-48 relative">
+                        <img src="https://sc02.alicdn.com/kf/A748b0110dca4493e8a9fbfc337963087s.png" alt="Custom Roll Labels" class="product-image">
+                        <div class="absolute top-4 left-4">
+                            <span class="bg-eco-green text-white text-[10px] font-bold px-2 py-1 rounded uppercase">Machine Ready</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-lg font-bold text-gray-900 mb-1">Custom Roll Labels</h3>
+                        <p class="text-xs text-gray-500 mb-4">Fast Application | Glossy Finish</p>
+                        <a href="#quote-form" class="block w-full border border-eco-green text-eco-green py-2 rounded text-xs font-bold hover:bg-eco-green hover:text-white transition text-center">Get Samples</a>
+                    </div>
+                </div>
+                <!-- Label 3: Clear Labels -->
+                <div class="product-card bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100">
+                    <div class="h-48 relative">
+                        <img src="https://sc02.alicdn.com/kf/A1ac579b6f2e14edab9e146f8970e6cf71.png" alt="Clear Labels" class="product-image">
+                        <div class="absolute top-4 left-4">
+                            <span class="bg-eco-green text-white text-[10px] font-bold px-2 py-1 rounded uppercase">Invisible Look</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-lg font-bold text-gray-900 mb-1">Clear Labels</h3>
+                        <p class="text-xs text-gray-500 mb-4">Transparent PE | Oil Resistant</p>
+                        <a href="#quote-form" class="block w-full border border-eco-green text-eco-green py-2 rounded text-xs font-bold hover:bg-eco-green hover:text-white transition text-center">Get Samples</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- QUOTE SECTION -->
+        <section id="quote-form" class="mb-24 scroll-mt-32">
+            <div class="bg-white rounded-3xl shadow-xl border border-gray-100 overflow-hidden flex flex-col lg:flex-row">
+                <div class="lg:w-1/2 p-8 lg:p-12 bg-gray-50 flex flex-col justify-center border-r border-gray-100">
+                    <h2 class="text-4xl lg:text-5xl font-bold text-gray-900 mb-6 leading-tight">Request a Free Quote & Consultation</h2>
+                    <p class="text-gray-600 mb-8 text-lg leading-relaxed">CXECOpack stands for quality, transparency and excellence for every customer. Fill out our quote request form and we'll reply to your message within 24 hours or less!</p>
+                    <p class="text-gray-600 mb-8 leading-relaxed">A dedicated packaging specialist is ready to guide you through every step of the custom packaging process—from initial consultation to full production and delivery—without breaking a sweat.</p>
+                    <div class="space-y-4 p-6 bg-white rounded-xl shadow-sm">
+                        <p class="text-sm font-semibold text-gray-900 uppercase tracking-widest">Need faster support?</p>
+                        <p class="text-gray-600">Email us at <a href="mailto:cx6@ca-changxing.com" class="text-eco-green font-bold hover:underline transition">cx6@ca-changxing.com</a></p>
+                    </div>
+                </div>
+                <div class="lg:w-1/2 p-8 lg:p-12">
+                    <form action="#" class="space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <input type="text" placeholder="First Name" class="w-full px-4 py-4 bg-gray-100 border-transparent rounded-lg focus:bg-white focus:border-eco-green focus:ring-0 transition outline-none" required>
+                            <input type="text" placeholder="Last Name" class="w-full px-4 py-4 bg-gray-100 border-transparent rounded-lg focus:bg-white focus:border-eco-green focus:ring-0 transition outline-none" required>
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <input type="email" placeholder="Email Address" class="w-full px-4 py-4 bg-gray-100 border-transparent rounded-lg focus:bg-white focus:border-eco-green focus:ring-0 transition outline-none" required>
+                            <input type="tel" placeholder="Phone Number" class="w-full px-4 py-4 bg-gray-100 border-transparent rounded-lg focus:bg-white focus:border-eco-green focus:ring-0 transition outline-none">
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <select class="w-full px-4 py-4 bg-gray-100 border-transparent rounded-lg focus:bg-white focus:border-eco-green focus:ring-0 transition text-gray-500 outline-none">
+                                <option value="">Quantity Range</option>
+                                <option value="300-500">300 - 500 pcs</option>
+                                <option value="500-1000">500 - 1000 pcs</option>
+                                <option value="1000-5000">1000 - 5000 pcs</option>
+                                <option value="5000+">5000+ pcs</option>
+                            </select>
+                            <select class="w-full px-4 py-4 bg-gray-100 border-transparent rounded-lg focus:bg-white focus:border-eco-green focus:ring-0 transition text-gray-500 outline-none">
+                                <option value="">Select Packaging Type</option>
+                                <option value="mailer">Mailer Boxes</option>
+                                <option value="retail">Retail Boxes</option>
+                                <option value="gift">Gift Boxes</option>
+                                <option value="bags">Paper Bags</option>
+                                <option value="flexible">Flexible Packaging</option>
+                                <option value="labels">Labels & Stickers</option>
+                            </select>
+                        </div>
+                        <textarea placeholder="Tell us about your project! Product requirements, design, dimensions, quantity, etc. - we can help." rows="4" class="w-full px-4 py-4 bg-gray-100 border-transparent rounded-lg focus:bg-white focus:border-eco-green focus:ring-0 transition outline-none"></textarea>
+                        <button type="submit" class="w-full bg-eco-green text-white py-4 rounded-xl font-bold text-lg hover:bg-eco-green-dark transition shadow-lg shadow-eco-green/20 uppercase tracking-widest">Get Free Quote</button>
+                        <p class="text-[10px] text-gray-400 text-center mt-4">By submitting this form you agree to our <a href="#" class="underline hover:text-eco-green">Terms of Service</a> and <a href="#" class="underline hover:text-eco-green">Privacy Policy</a>.</p>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-16">
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-12">
+            <div class="md:col-span-2">
+                <span class="text-2xl font-bold text-white mb-4 block">Guangdong Changxing Printing Co., Ltd.</span>
+                <p class="text-sm leading-relaxed max-w-md mb-4 text-gray-300">33 years of excellence in custom packaging. Certified factory providing sustainable and high-end solutions for global brands.</p>
+                <div class="space-y-2 text-sm mb-6">
+                    <p class="flex items-center"><i class="fas fa-envelope mr-3 text-eco-green"></i> <a href="mailto:cx6@ca-changxing.com" class="hover:text-white transition">cx6@ca-changxing.com</a></p>
+                    <p class="flex items-center"><i class="fas fa-map-marker-alt mr-3 text-eco-green"></i> Left of Hutoshi, Chaoshan Highway, Chao’an District, Chaozhou City, Guangdong Province, China</p>
+                </div>
+                <div class="flex space-x-4">
+                    <a href="#" class="text-gray-400 hover:text-white text-xl"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-white text-xl"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-white text-xl"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+            <div>
+                <h5 class="text-white font-bold mb-6">Quick Links</h5>
+                <ul class="space-y-4 text-sm">
+                    <li><a href="#boxes" class="hover:text-eco-green transition">Paper Boxes</a></li>
+                    <li><a href="#bags" class="hover:text-eco-green transition">Paper Bags</a></li>
+                    <li><a href="#flexible" class="hover:text-eco-green transition">Flexible Packaging</a></li>
+                    <li><a href="#cards" class="hover:text-eco-green transition">Brand Cards</a></li>
+                    <li><a href="#stickers" class="hover:text-eco-green transition">Labels & Stickers</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5 class="text-white font-bold mb-6">Support</h5>
+                <ul class="space-y-4 text-sm">
+                    <li><a href="#" class="hover:text-eco-green transition">Dieline Library</a></li>
+                    <li><a href="#" class="hover:text-eco-green transition">Material Guide</a></li>
+                    <li><a href="#quote-form" class="hover:text-eco-green transition">Get a Quote</a></li>
+                    <li><a href="#" class="hover:text-eco-green transition">FAQ</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 mt-16 pt-8 border-t border-gray-800 text-center text-xs">
+            © 2026 CXECOpack Packaging Solutions. All Rights Reserved.
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const sections = document.querySelectorAll('main section[id]');
+            const navLinks = document.querySelectorAll('.spy-link');
+
+            const options = {
+                root: null,
+                rootMargin: '-25% 0px -65% 0px',
+                threshold: 0
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const id = entry.target.getAttribute('id');
+                        navLinks.forEach(link => {
+                            if (link.getAttribute('href') === '#' + id) {
+                                link.classList.add('text-eco-green');
+                                link.classList.remove('text-gray-600');
+                            } else {
+                                link.classList.remove('text-eco-green');
+                                link.classList.add('text-gray-600');
+                            }
+                        });
+                    }
+                });
+            }, options);
+
+            sections.forEach(section => {
+                observer.observe(section);
+            });
+        });
+    </script>
+</body>
+</html>
